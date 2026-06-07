@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Sanova Brand Maroon Palette */
+  --color-maroon-50: #fff0f0;
+  --color-maroon-100: #ffe0e0;
+  --color-maroon-200: #ffb8b8;
+  --color-maroon-300: #ff8585;
+  --color-maroon-400: #ff4747;
+  --color-maroon-500: #800000; /* Sanova Maroon Primary */
+  --color-maroon-600: #660000;
+  --color-maroon-700: #4d0000;
+  --color-maroon-800: #330000;
+  --color-maroon-900: #1a0000;
+
+  /* Obsidian Slate Dark Palette */
+  --color-dark-bg: #0F0F0F; /* Strict Obsidian Dark requested */
+  --color-dark-card: #151515;
+  --color-dark-card-lighter: #1F1F1F;
+  --color-dark-border: #262626;
+  --color-dark-border-maroon: #4d1515;
+  --color-dark-text-main: #FFFFFF;
+  --color-dark-text-muted: #8E8E93;
+}
+
+/* Custom scrollbar optimized for elegant dark dashboard layout */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0F0F0F;
+}
+::-webkit-scrollbar-thumb {
+  background: #4d1515;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #800000;
+}
+

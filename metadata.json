@@ -1,0 +1,6 @@
+{
+  "name": "Looker Analytics Workspace",
+  "description": "An interactive, elegant single-screen dashboard framework designed to host and display the Looker Studio reporting canvas with responsive workspace controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
